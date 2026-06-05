@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI-Powered End-to-End Testing Agent - Portfolio Platform</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <aside class="sidebar">
+      <div class="sidebar-header">
+        <div class="brand">
+          <div class="brand-logo">QA</div>
+          <div class="brand-info">
+            <h1>AI-Testing Agent</h1>
+            <span>Platform Operations</span>
+          </div>
+        </div>
+      </div>
+
+      <nav class="nav-menu">
+        <li class="nav-item active" data-tab="overview">
+          <button id="nav-btn-overview">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+              <polyline points="9 22 9 12 15 12 15 22"></polyline>
+            </svg>
+            Project Overview
+          </button>
+        </li>
+        <li class="nav-item" data-tab="runner">
+          <button id="nav-btn-runner">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polygon points="5 3 19 12 5 21 5 3"></polygon>
+            </svg>
+            Live Test Runner
+          </button>
+        </li>
+        <li class="nav-item" data-tab="generator">
+          <button id="nav-btn-generator">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <polyline points="16 18 22 12 16 6"></polyline>
+              <polyline points="8 6 2 12 8 18"></polyline>
+            </svg>
+            AI Code Generator
+          </button>
+        </li>
+        <li class="nav-item" data-tab="visual">
+          <button id="nav-btn-visual">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="3" width="18" height="18" rx="2" ry="2"></rect>
+              <line x1="9" y1="3" x2="9" y2="21"></line>
+            </svg>
+            Visual Regression Studio
+          </button>
+        </li>
+        <li class="nav-item" data-tab="readiness">
+          <button id="nav-btn-readiness">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"></path>
+            </svg>
+            Release Readiness Gate
+          </button>
+        </li>
+        <li class="nav-item" data-tab="metrics">
+          <button id="nav-btn-metrics">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+              <line x1="18" y1="20" x2="18" y2="10"></line>
+              <line x1="12" y1="20" x2="12" y2="4"></line>
+              <line x1="6" y1="20" x2="6" y2="14"></line>
+            </svg>
+            Operations Metrics
+          </button>
+        </li>
+      </nav>
+
+      <div class="sidebar-footer">
+        <div class="system-status">
+          <div class="status-dot"></div>
+          <span>Agent Instance active</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Content Panel -->
+    <main class="main-content">
+      
+      <!-- TAB 1: OVERVIEW & CASE STUDY -->
+      <section id="tab-overview" class="tab-view active">
+        <div class="view-header">
+          <h2>Project Overview & Case Study</h2>
+          <p>Technical platform architecture and design specification for the Autonomous Quality Agent.</p>
+        </div>
+
+        <div class="overview-grid">
+          <div class="card">
+            <div class="doc-section">
+              <h3>Executive Summary</h3>
+              <p>In modern software delivery models, testing remains the primary bottleneck for continuous releases. Traditional automated suites are brittle, requiring significant developer hours to maintain as interfaces evolve. This engineering project demonstrates an <strong>AI-Powered End-to-End Testing Agent</strong> designed to operate autonomously within the release lifecycle.</p>
+              <p>Instead of relying on fragile hardcoded selectors, this platform simulates human-like discovery and navigation patterns, dynamically adapts in-memory to DOM mutations, and generates precise functional test cases directly from runtime structural analysis. This results in high release confidence, accelerated feedback loops, and near-zero script maintenance overhead.</p>
+            </div>
+
+            <div class="doc-section">
+              <h3>Problem Statement</h3>
+              <p>Enterprise engineering organizations face systemic barriers to scalable quality validation:</p>
+              <ul class="list-styled">
+                <li><strong>Frequent Interface Changes</strong>: Dynamic frontend adjustments routinely break static XPath or CSS path selectors, creating test failures unrelated to functional logic bugs.</li>
+                <li><strong>Manual QA Constraints</strong>: Validating complex checkout paths and visual regressions across multiple device break points is slow and non-scalable, resulting in longer code-freeze intervals.</li>
+                <li><strong>Maintenance Deficits</strong>: Automation engineers spend up to 40% of their bandwidth updating old scripts rather than building validation infrastructure.</li>
+                <li><strong>Evasion of Critical Regressions</strong>: Silent failures, API payload shifts, and micro-layout deviations bypass local testing frameworks and escape directly into production.</li>
+              </ul>
+            </div>
+
+            <div class="doc-section">
+              <h3>The Autonomous Solution</h3>
+              <p>We designed an intelligent quality engineering agent embedded into the deployment pipeline. The agent executes three core steps autonomously:</p>
+              <ul class="list-styled">
+                <li><strong>Discovery</strong>: Crawler models inspect DOM layout nodes, mapping interaction pathways.</li>
+                <li><strong>Script Synthesis</strong>: An LLM-based code compiler translates action goals into robust, self-healing Playwright scripts.</li>
+                <li><strong>Execution & Healing</strong>: Headless browsers run synthetic flows, dynamically mapping alternative selectors if standard targets fail, and classifying layout discrepancies using visual diff engines.</li>
+              </ul>
+            </div>
+
+            <div class="doc-section">
+              <h3>Why This Project Matters</h3>
+              <p>This project showcases the transition of quality engineering from basic script automation to robust autonomous agents. It displays deep expertise in platform architecture, custom DevOps pipeline integration, model orchestration, and automated failure classification, showing that modern engineering velocity does not need to compromise product quality.</p>
+            </div>
+          </div>
+
+          <div class="card" style="display: flex; flex-direction: column; gap: 20px;">
+            <div>
+              <h4 class="metric-label" style="margin-bottom: 12px; font-weight: 700;">Demonstrated Concepts</h4>
+              <div class="tech-tag-container" style="margin-top: 0;">
+                <span class="tech-tag">Quality Engineering</span>
+                <span class="tech-tag">Test Automation</span>
+                <span class="tech-tag">AI Agentic Loops</span>
+                <span class="tech-tag">DevOps Integration</span>
+                <span class="tech-tag">Continuous Delivery</span>
+                <span class="tech-tag">Site Reliability (SRE)</span>
+                <span class="tech-tag">Visual Regression</span>
+                <span class="tech-tag">Technical Operations</span>
+              </div>
+            </div>
+
+            <hr style="border: 0; border-top: 1px solid var(--border-subtle);">
+
+            <div>
+              <h4 class="metric-label" style="margin-bottom: 12px; font-weight: 700;">Technologies Explored</h4>
+              <div class="tech-tag-container" style="margin-top: 0;">
+                <span class="tech-tag">Playwright</span>
+                <span class="tech-tag">TypeScript</span>
+                <span class="tech-tag">Python (LangGraph)</span>
+                <span class="tech-tag">OpenAI API</span>
+                <span class="tech-tag">Docker</span>
+                <span class="tech-tag">GitHub Actions</span>
+                <span class="tech-tag">Node.js</span>
+              </div>
+            </div>
+
+            <hr style="border: 0; border-top: 1px solid var(--border-subtle);">
+
+            <div>
+              <h4 class="metric-label" style="margin-bottom: 12px; font-weight: 700;">Operations Impact</h4>
+              <div style="display: flex; flex-direction: column; gap: 12px; margin-top: 12px;">
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span style="font-size: 0.85rem; color: var(--text-muted);">Manual Effort Reduction</span>
+                  <span class="badge badge-green">-70%</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span style="font-size: 0.85rem; color: var(--text-muted);">Mean Time to Feedback</span>
+                  <span class="badge badge-cyan">8.5 min</span>
+                </div>
+                <div style="display: flex; justify-content: space-between; align-items: center;">
+                  <span style="font-size: 0.85rem; color: var(--text-muted);">Escaped Production Defects</span>
+                  <span class="badge badge-red">-85%</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 2: LIVE TEST RUNNER -->
+      <section id="tab-runner" class="tab-view">
+        <div class="view-header">
+          <h2>Test Execution Dashboard</h2>
+          <p>Monitor containerized parallel testing runs, execution timelines, and raw agent stdout logs.</p>
+        </div>
+
+        <div class="runner-layout">
+          <!-- Left Control Panel -->
+          <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; height: 100%;">
+            <div style="display: flex; flex-direction: column; gap: 20px; flex-grow: 1;">
+              <div class="card-header" style="margin-bottom: 0;">
+                <div class="card-title">
+                  <span class="status-dot" id="runner-header-status" style="animation: none;"></span>
+                  QA Test Suites
+                </div>
+                <span class="badge badge-cyan" id="suite-status-badge">Ready</span>
+              </div>
+
+              <div class="suite-control" id="suite-jobs-container">
+                <!-- Suite Item 1 -->
+                <div class="test-job-card" data-job-index="0" id="job-card-0">
+                  <div class="test-job-meta">
+                    <span class="test-job-name">Authentication Flow & Session Persistence</span>
+                    <span class="badge badge-purple" id="job-badge-0">Pending</span>
+                  </div>
+                  <div class="test-job-progress">
+                    <div class="test-job-progress-fill" id="job-progress-0"></div>
+                  </div>
+                </div>
+
+                <!-- Suite Item 2 -->
+                <div class="test-job-card" data-job-index="1" id="job-card-1">
+                  <div class="test-job-meta">
+                    <span class="test-job-name">Dynamic Product Catalog Filtering</span>
+                    <span class="badge badge-purple" id="job-badge-1">Pending</span>
+                  </div>
+                  <div class="test-job-progress">
+                    <div class="test-job-progress-fill" id="job-progress-1"></div>
+                  </div>
+                </div>
+
+                <!-- Suite Item 3 -->
+                <div class="test-job-card" data-job-index="2" id="job-card-2">
+                  <div class="test-job-meta">
+                    <span class="test-job-name">Cart Calculations & Checkout Gateway</span>
+                    <span class="badge badge-purple" id="job-badge-2">Pending</span>
+                  </div>
+                  <div class="test-job-progress">
+                    <div class="test-job-progress-fill" id="job-progress-2"></div>
+                  </div>
+                </div>
+
+                <!-- Suite Item 4 -->
+                <div class="test-job-card" data-job-index="3" id="job-card-3">
+                  <div class="test-job-meta">
+                    <span class="test-job-name">Interactive Analytics Graph Export</span>
+                    <span class="badge badge-purple" id="job-badge-3">Pending</span>
+                  </div>
+                  <div class="test-job-progress">
+                    <div class="test-job-progress-fill" id="job-progress-3"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="runner-btn" id="btn-run-suite" style="margin-top: 16px;">
+              <svg viewBox="0 0 24 24" width="18" height="18" fill="currentColor">
+                <polygon points="5 3 19 12 5 21 5 3"></polygon>
+              </svg>
+              Execute Testing Runner
+            </button>
+          </div>
+
+          <!-- Right Logs Console Panel -->
+          <div class="log-panel">
+            <div class="log-header">
+              <span>Standard Output Log (Stdout)</span>
+              <span id="log-speed-indicator">Speed: 1.0x</span>
+            </div>
+            <div class="log-stream" id="runner-log-stream">
+              <div class="log-line info">system: Initializing AI Testing Agent environment in sandbox...</div>
+              <div class="log-line info">system: Configured browsers: [chromium, firefox, webkit].</div>
+              <div class="log-line info">system: Waiting for operator to trigger execution sequence...</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 3: AI CODE GENERATOR -->
+      <section id="tab-generator" class="tab-view">
+        <div class="view-header">
+          <h2>AI-Generated Test Cases</h2>
+          <p>Select target workflows to witness the agent compile layout mappings into robust Playwright test scripts.</p>
+        </div>
+
+        <div class="generator-layout">
+          <!-- Left Target Selection -->
+          <div class="card generator-controls">
+            <h4 class="metric-label" style="margin-bottom: 8px;">Select User Journey</h4>
+
+            <div class="journey-selector active" id="journey-auth" data-journey="auth">
+              <div class="journey-title">User Authentication Loop</div>
+              <div class="journey-desc">Generates test validations verifying MFA logins, token parsing, and redirection paths.</div>
+            </div>
+
+            <div class="journey-selector" id="journey-cart" data-journey="cart">
+              <div class="journey-title">Multi-Step Checkout Flow</div>
+              <div class="journey-desc">Synthesizes interaction mappings to verify dynamic item additions, discount codes, and API validations.</div>
+            </div>
+
+            <div class="journey-selector" id="journey-filters" data-journey="filters">
+              <div class="journey-title">Data Grid Sorting & Filters</div>
+              <div class="journey-desc">Generates complex tests for scrolling layouts, multiselect inputs, and state updates.</div>
+            </div>
+
+            <div class="journey-selector" id="journey-api" data-journey="api">
+              <div class="journey-title">Webhooks & Network Interception</div>
+              <div class="journey-desc">Mocks network response codes and verifies robust client-side error handling models.</div>
+            </div>
+          </div>
+
+          <!-- Right Editor Screen -->
+          <div class="editor-panel">
+            <div class="editor-header">
+              <div class="editor-filename" id="generator-filename">tests/auth-validation.spec.ts</div>
+              <span class="badge badge-purple" id="generator-badge">Ready</span>
+            </div>
+            <div class="editor-view" id="generator-editor-view">
+              <!-- Content written dynamically by code typist script -->
+            </div>
+            <div class="agent-thinking-box" id="generator-thinking-box" style="display: none;">
+              <div class="agent-thinking-spinner"></div>
+              <div id="generator-thinking-message">Agent is synthesizing Playwright locator bindings...</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 4: VISUAL REGRESSION -->
+      <section id="tab-visual" class="tab-view">
+        <div class="view-header">
+          <h2>Regression Detection & Visual Validation</h2>
+          <p>Drag the center slider to contrast baseline interface captures against candidate regression builds.</p>
+        </div>
+
+        <div class="visual-regression-container">
+          <div class="grid-cols-4">
+            <div class="card metric-card">
+              <div class="metric-label">Structural Similarity (SSIM)</div>
+              <div class="metric-value" style="color: var(--color-red);">94.8%</div>
+              <div class="metric-trend trend-down">
+                <span>↓ 5.2% deviation detected</span>
+              </div>
+            </div>
+
+            <div class="card metric-card">
+              <div class="metric-label">Layout Shifts Detected</div>
+              <div class="metric-value">2</div>
+              <div class="metric-trend trend-down">
+                <span>Critical node changes</span>
+              </div>
+            </div>
+
+            <div class="card metric-card">
+              <div class="metric-label">Missing Assets / Elements</div>
+              <div class="metric-value">1</div>
+              <div class="metric-trend trend-down">
+                <span>Primary Action Button</span>
+              </div>
+            </div>
+
+            <div class="card metric-card">
+              <div class="metric-label">Visual Status</div>
+              <div class="metric-value" style="color: var(--color-red); font-size: 1.8rem; padding-top: 6px;">DEVIATED</div>
+            </div>
+          </div>
+
+          <!-- Slider Workspace -->
+          <div class="slider-sandbox" id="slider-sandbox">
+            <div class="baseline-badge">Baseline Image (Expected)</div>
+            <div class="candidate-badge">Candidate Build (Actual Regression)</div>
+
+            <!-- Left: Baseline (Expected clean layout) -->
+            <div class="viewport-side viewport-baseline">
+              <div class="site-mockup">
+                <div class="mock-nav">
+                  <div class="mock-logo">Enterprise Panel</div>
+                  <div class="mock-menu">
+                    <div class="mock-menu-item"></div>
+                    <div class="mock-menu-item"></div>
+                    <div class="mock-menu-item"></div>
+                  </div>
+                </div>
+                <div class="mock-hero">
+                  <div class="mock-hero-content">
+                    <div class="mock-title"></div>
+                    <div class="mock-desc">
+                      <div class="mock-line-long"></div>
+                      <div class="mock-line-mid"></div>
+                    </div>
+                    <div class="mock-btn"></div>
+                  </div>
+                  <div class="mock-graphic">
+                    <div class="mock-shape"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Right: Candidate (Actual container width will cover it from left) -->
+            <div class="viewport-side viewport-candidate" id="viewport-candidate">
+              <div class="site-mockup">
+                <div class="mock-nav">
+                  <div class="mock-logo">Enterprise Panel</div>
+                  <div class="mock-menu">
+                    <div class="mock-menu-item"></div>
+                    <div class="mock-menu-item"></div>
+                    <div class="mock-menu-item"></div>
+                  </div>
+                </div>
+                <div class="mock-hero">
+                  <div class="mock-hero-content">
+                    <div class="mock-title deviated" title="Visual Bug: Font size increase caused title to spill into next line."></div>
+                    <div class="mock-desc">
+                      <div class="mock-line-long"></div>
+                      <div class="mock-line-mid deviated" title="Visual Bug: Padding mismatch causes description content collision."></div>
+                    </div>
+                    <div class="mock-btn deviated" title="Visual Bug: CSS trigger 'display:none' renders primary button invisible."></div>
+                  </div>
+                  <div class="mock-graphic">
+                    <div class="mock-shape deviated" title="Visual Bug: Absolute positioning offset shift during media query rendering."></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Draggable handle line -->
+            <div class="slider-handle" id="slider-handle">
+              <div class="slider-handle-button">↔</div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 5: RELEASE READINESS -->
+      <section id="tab-readiness" class="tab-view">
+        <div class="view-header">
+          <h2>Release Readiness & Failure Analyzer</h2>
+          <p>Evaluate quality benchmarks, risk indexes, and automated trace classification details.</p>
+        </div>
+
+        <div class="readiness-columns">
+          <!-- Left Risk Indicator -->
+          <div class="card" style="display: flex; flex-direction: column; justify-content: space-between; align-items: center; min-height: 480px;">
+            <div class="card-header" style="width: 100%;">
+              <div class="card-title">Release Gating Analysis</div>
+              <span class="badge badge-orange" id="readiness-confidence-badge">Risk Detected</span>
+            </div>
+
+            <!-- Circular Progress Indicator -->
+            <div class="radar-gauge-container">
+              <div class="radar-radial">
+                <svg width="220" height="220">
+                  <defs>
+                    <linearGradient id="cyan-purple-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#00f2fe"></stop>
+                      <stop offset="100%" stop-color="#7f5af0"></stop>
+                    </linearGradient>
+                  </defs>
+                  <circle cx="110" cy="110" r="100" class="radar-radial-bg"></circle>
+                  <circle cx="110" cy="110" r="100" class="radar-radial-fill" id="readiness-radial-fill"></circle>
+                </svg>
+                <div class="radar-radial-text">
+                  <div class="radar-radial-percentage" id="readiness-percentage-value">0%</div>
+                  <div class="radar-radial-label">Readiness Index</div>
+                </div>
+              </div>
+              <p style="font-size: 0.88rem; color: var(--text-muted); text-align: center; max-width: 320px;">
+                Pipeline gating policies require an index threshold of <strong style="color: var(--color-cyan);">95%</strong> to automatically promote build candidates.
+              </p>
+            </div>
+
+            <!-- Deployment Policy Checklist -->
+            <div class="readiness-criteria-list" style="width: 100%; margin-top: 16px;">
+              <div class="criteria-item">
+                <div class="criteria-info">
+                  <div class="criteria-icon pass">✓</div>
+                  <span class="criteria-name">Core API Payload Mappings</span>
+                </div>
+                <span class="badge badge-green">PASS</span>
+              </div>
+              <div class="criteria-item">
+                <div class="criteria-info">
+                  <div class="criteria-icon warn">!</div>
+                  <span class="criteria-name">Visual Regressions</span>
+                </div>
+                <span class="badge badge-orange">WARNING</span>
+              </div>
+              <div class="criteria-item">
+                <div class="criteria-info">
+                  <div class="criteria-icon fail">✗</div>
+                  <span class="criteria-name">Functional Test Assertions</span>
+                </div>
+                <span class="badge badge-red">1 FAILED</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Right Failure Diagnoser -->
+          <div class="card failure-analyzer-panel" style="min-height: 480px;">
+            <div class="card-header">
+              <div class="card-title">Intelligent Failure Classification</div>
+              <span class="badge badge-cyan">AI Engine Diagnostics</span>
+            </div>
+
+            <div class="failure-item">
+              <div class="failure-meta">
+                <span class="failure-title">TimeoutError: waiting for locator('button.checkout-btn')</span>
+                <span class="badge badge-red">CRITICAL</span>
+              </div>
+
+              <div class="failure-code">
+  at tests/checkout.spec.ts:42
+  39 |   await page.goto('/cart');
+  40 |   await page.click('input[name="terms"]');
+  > 41 |   await page.click('button.checkout-btn');
+       |              ^ Timeout 5000ms waiting for element...
+              </div>
+
+              <div class="ai-recommendation-box">
+                <div class="ai-recommendation-title">
+                  <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="3">
+                    <circle cx="12" cy="12" r="10"></circle>
+                    <line x1="12" y1="16" x2="12" y2="12"></line>
+                    <line x1="12" y1="8" x2="12.01" y2="8"></line>
+                  </svg>
+                  Self-Healing Recommendation
+                </div>
+                <div class="ai-recommendation-content">
+                  DOM analysis shows <code>&lt;button class="checkout-btn"&gt;</code> has been modified to <code>&lt;button class="checkout-submit-action" id="pay-submit"&gt;</code>. 
+                  <br><strong>Recommended fix:</strong> Update target selector to <code>#pay-submit</code>. In-memory self-healing healed this selector automatically on retry step 2.
+                </div>
+              </div>
+            </div>
+
+            <div style="display: flex; flex-direction: column; gap: 8px;">
+              <h4 class="metric-label">Logs Interception Triage</h4>
+              <div style="background: rgba(0,0,0,0.3); border: 1px solid var(--border-subtle); border-radius: 6px; padding: 12px; font-family: var(--font-code); font-size: 0.75rem; color: var(--text-muted); line-height: 1.4;">
+                <span style="color: var(--color-red);">[ERROR]</span> 17:04:12.890 API Call failed: POST /api/checkout/submit status 500 Internal Server Error. <br>
+                <span style="color: var(--color-cyan);">[TRACE]</span> X-Correlation-ID: devops-job-883a-4f12<br>
+                <span style="color: var(--color-orange);">[WARN]</span> Webpack layout shift in chunk-829.js (210ms shift)
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- TAB 6: OPERATIONS METRICS -->
+      <section id="tab-metrics" class="tab-view">
+        <div class="view-header">
+          <h2>Engineering Quality & Operations Metrics</h2>
+          <p>Realized operational metrics detailing pipeline acceleration and defect minimization.</p>
+        </div>
+
+        <div class="grid-cols-4">
+          <div class="card metric-card">
+            <div class="metric-label">Manual Test Reductions</div>
+            <div class="metric-value">70%</div>
+            <div class="metric-trend trend-up">
+              <span>Saved 80+ engineering hours/week</span>
+            </div>
+          </div>
+
+          <div class="card metric-card">
+            <div class="metric-label">Mean Validation Speed</div>
+            <div class="metric-value">8.5m</div>
+            <div class="metric-trend trend-up">
+              <span>Down from 6.0 hours</span>
+            </div>
+          </div>
+
+          <div class="card metric-card">
+            <div class="metric-label">Escaped Defects</div>
+            <div class="metric-value">85%</div>
+            <div class="metric-trend trend-up">
+              <span>Decrease in production escapes</span>
+            </div>
+          </div>
+
+          <div class="card metric-card">
+            <div class="metric-label">Self-Healed Selectors</div>
+            <div class="metric-value">1,490+</div>
+            <div class="metric-trend trend-up">
+              <span>Zero manual selector updates</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid-cols-2">
+          <!-- Regression Incidents Chart -->
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Production Escape Defect Counts</div>
+              <span class="badge badge-purple">Monthly Escapes</span>
+            </div>
+            
+            <div class="chart-container" id="chart-defects">
+              <div class="chart-axis-y">
+                <span>40</span>
+                <span>20</span>
+                <span>0</span>
+              </div>
+              
+              <!-- Month columns -->
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar primary" style="height: 90%;" data-value="36">
+                    <span class="chart-bar-tooltip">36 Defects (Before)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 1</span>
+              </div>
+
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar primary" style="height: 82%;" data-value="33">
+                    <span class="chart-bar-tooltip">33 Defects (Before)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 2</span>
+              </div>
+
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar primary" style="height: 75%;" data-value="30">
+                    <span class="chart-bar-tooltip">30 Defects (Before)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 3</span>
+              </div>
+
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <!-- AI testing agent deployed in Month 4 -->
+                  <div class="chart-bar secondary" style="height: 25%;" data-value="10">
+                    <span class="chart-bar-tooltip">10 Defects (AI Deployed)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 4</span>
+              </div>
+
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar secondary" style="height: 15%;" data-value="6">
+                    <span class="chart-bar-tooltip">6 Defects (AI Active)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 5</span>
+              </div>
+
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar secondary" style="height: 10%;" data-value="4">
+                    <span class="chart-bar-tooltip">4 Defects (AI Active)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 6</span>
+              </div>
+            </div>
+            <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 16px; text-align: center;">
+              Blue represents defect rate prior to implementing AI validation. Purple illustrates operations post-adoption.
+            </p>
+          </div>
+
+          <!-- Deployments / Release Frequency Chart -->
+          <div class="card">
+            <div class="card-header">
+              <div class="card-title">Daily Deployment Velocity</div>
+              <span class="badge badge-cyan">Successful Promoted Builds</span>
+            </div>
+
+            <div class="chart-container" id="chart-deployments">
+              <div class="chart-axis-y">
+                <span>30</span>
+                <span>15</span>
+                <span>0</span>
+              </div>
+              
+              <!-- Month columns -->
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar primary" style="height: 10%;" data-value="3">
+                    <span class="chart-bar-tooltip">3 / week (Staged QA)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 1</span>
+              </div>
+
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar primary" style="height: 13%;" data-value="4">
+                    <span class="chart-bar-tooltip">4 / week (Staged QA)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 2</span>
+              </div>
+
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar primary" style="height: 10%;" data-value="3">
+                    <span class="chart-bar-tooltip">3 / week (Staged QA)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 3</span>
+              </div>
+
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <!-- AI agent deployed Month 4 -->
+                  <div class="chart-bar secondary" style="height: 50%;" data-value="15">
+                    <span class="chart-bar-tooltip">15 / week (Continuous Gate)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 4</span>
+              </div>
+
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar secondary" style="height: 80%;" data-value="24">
+                    <span class="chart-bar-tooltip">24 / week (Continuous Gate)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 5</span>
+              </div>
+
+              <div class="chart-bar-group">
+                <div class="chart-bar-wrapper">
+                  <div class="chart-bar secondary" style="height: 93%;" data-value="28">
+                    <span class="chart-bar-tooltip">28 / week (Continuous Gate)</span>
+                  </div>
+                </div>
+                <span class="chart-bar-label">Month 6</span>
+              </div>
+            </div>
+            <p style="font-size: 0.78rem; color: var(--text-muted); margin-top: 16px; text-align: center;">
+              Removal of human gates in regression validation allowed velocity to scale from 3 to 28 deploys per week.
+            </p>
+          </div>
+        </div>
+      </section>
+
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
